@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f4efe5">
+    <title>Steam game | ばなみ✾</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Steamページ専用CSS -->
+    <style>
+
+        /* 蔵書目録のサブタイトル */
+        .steam-catalogue .catalogue-subtitle {
+            font-size: 12px;
+            letter-spacing: 0.15em;
+            color: #92877c;
+            margin: 0 0 20px;
+        }
+
+        /* ゲーム一覧 */
+        .catalogue-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* 各ゲームタイトル */
+        .catalogue-list li {
+            display: flex;
+            align-items: baseline;
+            gap: 14px;
+            padding: 13px 8px;
+            margin: 0;
+            border-bottom: 1px dotted #c9bda7;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        /* アンティーク調の装飾記号 */
+        .catalogue-list .catalogue-icon {
+            color: #a58d60;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        /* 最後の作品は仕切り線なし */
+        .catalogue-list li:last-child {
+            border-bottom: none;
+        }
+
+    </style>
+</head>
+
+<body class="blue">
+
+    <a class="skip" href="#main">本文へスキップ</a>
+
+    <!-- 共通ヘッダー -->
+    <header class="site-header">
+        <a class="brand" href="index.html">ばなみ<span>✾</span></a>
+
+        <nav aria-label="メインナビ">
+            <a href="attention.html">Attention</a>
+            <a href="games.html">Games</a>
+            <a href="activity.html">Activity</a>
+            <a href="links.html">Links</a>
+        </nav>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main id="main" class="book">
+
+        <a class="back" href="games.html">← ゲーム一覧へ戻る</a>
+
+        <!-- ページタイトル -->
+        <header class="chapter">
+            <div class="flourish" aria-hidden="true">❦</div>
+            <h1>Steam game</h1>
+            <p>STEAM</p>
+            <div class="rule" aria-hidden="true"></div>
+        </header>
+
+        <!-- 蔵書目録 -->
+        <section class="entry steam-catalogue">
+
+            <h2>Library Catalogue</h2>
+            <p class="catalogue-subtitle">プレイ作品</p>
+
+            <ul class="catalogue-list">
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>Yu-Gi-Oh!MASTER DUEL</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>R.E.P.O</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>PHASMO PHOBIA</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>FEIGN</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>STREET FIGHTER6</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>めっちゃカメレオン</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>デジモンストーリー タイムストレンジャー</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>DiNKUM</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>ほりほりドリル</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>POWER WASH SIMULATOR</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>CORE KEEPER</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>STARDEW VALLEY</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>Re:Legend</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>CRAFTPIA</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>STAXEL</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>ネクロバリスタ：最後の一杯</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>RAFT</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>AGE of EMPIRES HD EDITION</span>
+                </li>
+
+                <li>
+                    <span class="catalogue-icon" aria-hidden="true">❧</span>
+                    <span>PEAK</span>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- 共通フッター -->
+    <footer class="site-footer">
+        ばなみ✾ &nbsp; · &nbsp; Last updated Dec. 28, 2026
+        <br>
+        <a href="index.html">Home</a>
+    </footer>
+
+</body>
+
+</html>

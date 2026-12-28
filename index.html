@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f4efe5">
+
+    <title>Home | ばなみ✾</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* プロフィール画像の外枠 */
+        .cover-avatar {
+            position: relative;
+            display: block;
+            width: 100px;
+            height: 100px;
+            min-width: 100px;
+            min-height: 100px;
+            flex-shrink: 0;
+            box-sizing: border-box;
+            border-radius: 50%;
+            border: 2px solid #b8a17d;
+            outline: 1px solid #b8a17d;
+            outline-offset: 5px;
+            margin: 15px auto 20px;
+            overflow: hidden;
+        }
+
+        /* 外枠の内側に収める画像 */
+        .cover-avatar > img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            object-fit: cover;
+            object-position: center;
+            transform: scale(1.4);
+            transform-origin: center;
+            margin: 0;
+            border: none;
+        }
+    </style>
+
+</head>
+
+<body class="home">
+
+    <a class="skip" href="#main">本文へスキップ</a>
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            ばなみ<span>✾</span>
+        </a>
+
+        <nav aria-label="メインナビ">
+            <a href="attention.html">Attention</a>
+            <a href="games.html">Games</a>
+            <a href="activity.html">Activity</a>
+            <a href="links.html">Links</a>
+        </nav>
+
+    </header>
+
+    <main id="main" class="book">
+
+        <article class="spread">
+
+            <!-- 洋書の表紙 -->
+            <section class="cover">
+
+                <div class="cover-inner">
+
+                    <div class="ornament top" aria-hidden="true">❦</div>
+
+                    <div class="flower" aria-hidden="true">✾</div>
+
+                    <h1>
+                        Banami’s<br>
+                        <em>Collection</em>
+                    </h1>
+
+                    <!-- プロフィール画像 -->
+                    <div class="cover-avatar">
+                        <img src="images/profile.png"
+                             alt="ばなみのプロフィール画像">
+                    </div>
+
+                    <div class="cover-name">ばなみ ✾</div>
+
+                    <div class="cover-divider" aria-hidden="true">
+                        ──── ❧ ────
+                    </div>
+
+                    <p>24時間たたかう既婚社畜雌</p>
+
+                    <p>
+                        お給料は夫と趣味に全ベット♡<br>
+                        そして、静かに暮らしたい
+                    </p>
+
+                    <div class="ornament bottom" aria-hidden="true">❦</div>
+
+                </div>
+
+            </section>
+
+            <!-- 目次 -->
+            <section class="contents">
+
+                <header>
+                    <h2>Contents</h2>
+                    <p>目次</p>
+                </header>
+
+                <a class="notice" href="attention.html">
+                    ✧ 初めましての方は Attention をご覧ください
+                </a>
+
+                <ul class="toc">
+
+                    <li>
+                        <a href="profile.html">
+                            <span class="toc-icon" aria-hidden="true">✾</span>
+                            <span class="item-text">
+                                <strong>Profile</strong>
+                                <small>自己紹介</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="attention.html">
+                            <span class="toc-icon" aria-hidden="true">◇</span>
+                            <span class="item-text">
+                                <strong>Attention</strong>
+                                <small>お繋がりの前に</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="games.html">
+                            <span class="toc-icon" aria-hidden="true">♔</span>
+                            <span class="item-text">
+                                <strong>Games</strong>
+                                <small>ゲームプロフィール</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="activity.html">
+                            <span class="toc-icon" aria-hidden="true">✧</span>
+                            <span class="item-text">
+                                <strong>Activity</strong>
+                                <small>イベント・ライブ</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="biglove.html">
+                            <span class="toc-icon" aria-hidden="true">♡</span>
+                            <span class="item-text">
+                                <strong>Big Love</strong>
+                                <small>相互さんとの思い出</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="links.html">
+                            <span class="toc-icon" aria-hidden="true">∞</span>
+                            <span class="item-text">
+                                <strong>Links</strong>
+                                <small>SNS・外部リンク</small>
+                            </span>
+                            <span class="leader"></span>
+                            <span class="arrow">›</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- SNSリンク -->
+                <div class="socials">
+
+                    <a class="external"
+                       href="https://twitter.com/B_Na_ku8"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        X / Twitter <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="external"
+                       href="https://bsky.app/profile/bnm873.bsky.social"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Bluesky <span aria-hidden="true">↗</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        ばなみ✾ &nbsp; · &nbsp; Last updated Dec. 28, 2026
+        <br>
+        <a href="index.html">Home</a>
+    </footer>
+
+</body>
+
+</html>
